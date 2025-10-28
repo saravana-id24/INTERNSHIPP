@@ -1,0 +1,501 @@
+Prescriber Name,State,Specialty,Total Prescriptions,Painkiller Prescriptions,Total Painkiller Cost,Painkiller Ratio,High Risk
+Dr. Kumar,TN,Orthopedics,375,226,248453.03,0.602666667,Yes
+Dr. Sharma,MH,Emergency Care,580,521,697359.36,0.898275862,Yes
+Dr. Mehta,DL,Internal Medicine,247,179,388537.94,0.724696356,Yes
+Dr. Iyer,KA,General Medicine,721,358,321237.39,0.496532594,No
+Dr. Verma,WB,Internal Medicine,498,171,161993.59,0.343373494,No
+Dr. Reddy,GJ,Orthopedics,408,140,328162.91,0.343137255,No
+Dr. Patel,RJ,Pain Management,205,95,124993.85,0.463414634,No
+Dr. Singh,UP,Pain Management,675,409,531250.63,0.605925926,Yes
+Dr. Joshi,AP,Internal Medicine,408,138,141084.23,0.338235294,No
+Dr. Das,PB,Pain Management,727,531,1064560.49,0.7303989,Yes
+Dr. Kumar,TN,Pain Management,280,107,167742.17,0.382142857,No
+Dr. Sharma,MH,General Medicine,821,642,1581005.58,0.781973203,Yes
+Dr. Mehta,DL,Emergency Care,630,242,205239.08,0.384126984,No
+Dr. Iyer,KA,General Medicine,322,203,380354.14,0.630434783,Yes
+Dr. Verma,WB,General Medicine,730,415,612643.75,0.568493151,No
+Dr. Reddy,GJ,Pain Management,322,100,217706.51,0.310559006,No
+Dr. Patel,RJ,Emergency Care,840,534,680199.94,0.635714286,Yes
+Dr. Singh,UP,Orthopedics,566,240,438255.77,0.424028269,No
+Dr. Joshi,AP,Pain Management,941,550,755927.48,0.584484591,No
+Dr. Das,PB,Orthopedics,712,567,569456.36,0.796348315,Yes
+Dr. Kumar,TN,Internal Medicine,420,335,663555.12,0.797619048,Yes
+Dr. Sharma,MH,Emergency Care,395,203,248314.42,0.513924051,No
+Dr. Mehta,DL,Pain Management,491,289,446169.82,0.588594705,No
+Dr. Iyer,KA,General Medicine,734,453,392094.49,0.617166213,Yes
+Dr. Verma,WB,General Medicine,620,495,784289.41,0.798387097,Yes
+Dr. Reddy,GJ,Pain Management,920,811,1473481.57,0.881521739,Yes
+Dr. Patel,RJ,Internal Medicine,974,923,1563798.85,0.947638604,Yes
+Dr. Singh,UP,Emergency Care,107,33,33170.95,0.308411215,No
+Dr. Joshi,AP,Orthopedics,481,435,550894.24,0.904365904,Yes
+Dr. Das,PB,Pain Management,523,428,369330.08,0.818355641,Yes
+Dr. Kumar,TN,Pain Management,334,210,421293.06,0.628742515,Yes
+Dr. Sharma,MH,Internal Medicine,164,123,223373.75,0.75,Yes
+Dr. Mehta,DL,Pain Management,231,156,387757.74,0.675324675,Yes
+Dr. Iyer,KA,Emergency Care,968,884,1512581.21,0.91322314,Yes
+Dr. Verma,WB,General Medicine,556,211,258798.15,0.379496403,No
+Dr. Reddy,GJ,Internal Medicine,414,363,804238.46,0.876811594,Yes
+Dr. Patel,RJ,Orthopedics,720,549,836900.62,0.7625,Yes
+Dr. Singh,UP,Emergency Care,191,173,239589.46,0.905759162,Yes
+Dr. Joshi,AP,Internal Medicine,539,384,625496.3,0.712430427,Yes
+Dr. Das,PB,Internal Medicine,866,419,933257.81,0.483833718,No
+Dr. Kumar,TN,Internal Medicine,135,68,154463.83,0.503703704,No
+Dr. Sharma,MH,Pain Management,803,565,989568.33,0.703611457,Yes
+Dr. Mehta,DL,Orthopedics,145,55,84845.92,0.379310345,No
+Dr. Iyer,KA,General Medicine,703,604,1476680.39,0.859174964,Yes
+Dr. Verma,WB,Internal Medicine,299,161,355494.81,0.538461538,No
+Dr. Reddy,GJ,General Medicine,101,73,93612.38,0.722772277,Yes
+Dr. Patel,RJ,Internal Medicine,234,91,191750.75,0.388888889,No
+Dr. Singh,UP,Emergency Care,682,276,526623.38,0.404692082,No
+Dr. Joshi,AP,Pain Management,200,123,218955.66,0.615,Yes
+Dr. Das,PB,Emergency Care,618,488,576124.58,0.789644013,Yes
+Dr. Kumar,TN,General Medicine,567,184,281560.9,0.324514991,No
+Dr. Sharma,MH,Emergency Care,208,149,156595.27,0.716346154,Yes
+Dr. Mehta,DL,Pain Management,163,90,170250.43,0.552147239,No
+Dr. Iyer,KA,Orthopedics,275,97,116526.19,0.352727273,No
+Dr. Verma,WB,General Medicine,982,813,1832821.77,0.82790224,Yes
+Dr. Reddy,GJ,General Medicine,820,343,455995.36,0.418292683,No
+Dr. Patel,RJ,General Medicine,803,661,1444356.04,0.823163138,Yes
+Dr. Singh,UP,Pain Management,238,120,254813.32,0.504201681,No
+Dr. Joshi,AP,General Medicine,773,730,1178773.47,0.944372574,Yes
+Dr. Das,PB,Internal Medicine,695,409,711102.5,0.588489209,No
+Dr. Kumar,TN,Internal Medicine,722,378,937714.91,0.523545706,No
+Dr. Sharma,MH,General Medicine,236,179,361800.32,0.758474576,Yes
+Dr. Mehta,DL,Emergency Care,1000,613,1099554.12,0.613,Yes
+Dr. Iyer,KA,Pain Management,415,125,214438.8,0.301204819,No
+Dr. Verma,WB,Pain Management,357,202,466691.57,0.565826331,No
+Dr. Reddy,GJ,Emergency Care,876,513,691469.68,0.585616438,No
+Dr. Patel,RJ,General Medicine,664,442,383935.59,0.665662651,Yes
+Dr. Singh,UP,Orthopedics,604,291,651111.76,0.481788079,No
+Dr. Joshi,AP,Pain Management,915,545,572636.09,0.595628415,No
+Dr. Das,PB,Emergency Care,111,57,139281.47,0.513513514,No
+Dr. Kumar,TN,Emergency Care,330,258,496081.87,0.781818182,Yes
+Dr. Sharma,MH,Pain Management,585,188,429700.96,0.321367521,No
+Dr. Mehta,DL,Internal Medicine,476,387,934292.82,0.81302521,Yes
+Dr. Iyer,KA,Orthopedics,394,277,584876.93,0.703045685,Yes
+Dr. Verma,WB,Internal Medicine,647,291,585146.68,0.449768161,No
+Dr. Reddy,GJ,General Medicine,700,254,466997.84,0.362857143,No
+Dr. Patel,RJ,General Medicine,506,266,529689.4,0.5256917,No
+Dr. Singh,UP,Emergency Care,842,782,1669895.26,0.928741093,Yes
+Dr. Joshi,AP,General Medicine,294,218,486811.6,0.741496599,Yes
+Dr. Das,PB,Orthopedics,637,302,577146.31,0.474097331,No
+Dr. Kumar,TN,Pain Management,545,383,669741.11,0.702752294,Yes
+Dr. Sharma,MH,Internal Medicine,843,690,874151.85,0.818505338,Yes
+Dr. Mehta,DL,General Medicine,894,697,1677688.13,0.779642058,Yes
+Dr. Iyer,KA,Emergency Care,642,384,459841.58,0.598130841,No
+Dr. Verma,WB,Orthopedics,226,138,228154.55,0.610619469,Yes
+Dr. Reddy,GJ,Orthopedics,758,600,1197547.24,0.791556728,Yes
+Dr. Patel,RJ,Emergency Care,949,413,409728.67,0.435194942,No
+Dr. Singh,UP,Orthopedics,617,407,817330.05,0.659643436,Yes
+Dr. Joshi,AP,Pain Management,752,659,1381709.3,0.876329787,Yes
+Dr. Das,PB,General Medicine,395,298,655338.12,0.75443038,Yes
+Dr. Kumar,TN,General Medicine,152,105,114154.05,0.690789474,Yes
+Dr. Sharma,MH,Internal Medicine,627,536,478916.64,0.854864434,Yes
+Dr. Mehta,DL,Pain Management,173,136,113011.14,0.786127168,Yes
+Dr. Iyer,KA,General Medicine,774,504,584267.71,0.651162791,Yes
+Dr. Verma,WB,General Medicine,717,545,1244992.53,0.760111576,Yes
+Dr. Reddy,GJ,Internal Medicine,162,114,228682.43,0.703703704,Yes
+Dr. Patel,RJ,Internal Medicine,895,539,954117.37,0.602234637,Yes
+Dr. Singh,UP,Pain Management,760,384,638274.98,0.505263158,No
+Dr. Joshi,AP,Internal Medicine,313,178,368155.63,0.568690096,No
+Dr. Das,PB,Emergency Care,137,78,173349.65,0.569343066,No
+Dr. Kumar,TN,Internal Medicine,806,318,635626.45,0.394540943,No
+Dr. Sharma,MH,Emergency Care,316,97,179204.47,0.306962025,No
+Dr. Mehta,DL,Emergency Care,265,228,387294.6,0.860377358,Yes
+Dr. Iyer,KA,Orthopedics,647,502,603439.05,0.775888717,Yes
+Dr. Verma,WB,General Medicine,918,647,1419099.14,0.704793028,Yes
+Dr. Reddy,GJ,Orthopedics,695,616,1440666.69,0.886330935,Yes
+Dr. Patel,RJ,General Medicine,233,170,237685.44,0.729613734,Yes
+Dr. Singh,UP,Internal Medicine,994,736,1088245.37,0.740442656,Yes
+Dr. Joshi,AP,General Medicine,786,592,586633.21,0.753180662,Yes
+Dr. Das,PB,Internal Medicine,739,233,487595.12,0.315290934,No
+Dr. Kumar,TN,Internal Medicine,250,114,105474.74,0.456,No
+Dr. Sharma,MH,Emergency Care,412,272,553403.33,0.660194175,Yes
+Dr. Mehta,DL,Emergency Care,158,77,119058.52,0.487341772,No
+Dr. Iyer,KA,General Medicine,540,280,555577.93,0.518518519,No
+Dr. Verma,WB,Orthopedics,889,681,572018.57,0.766029246,Yes
+Dr. Reddy,GJ,General Medicine,391,233,397956.78,0.595907928,No
+Dr. Patel,RJ,Orthopedics,361,213,454639.14,0.590027701,No
+Dr. Singh,UP,Pain Management,665,479,573290.96,0.720300752,Yes
+Dr. Joshi,AP,Orthopedics,597,335,537722.97,0.561139028,No
+Dr. Das,PB,Orthopedics,608,309,733131.53,0.508223684,No
+Dr. Kumar,TN,Pain Management,527,453,647646.51,0.859582543,Yes
+Dr. Sharma,MH,Internal Medicine,654,219,311425.96,0.334862385,No
+Dr. Mehta,DL,Orthopedics,155,51,70378.19,0.329032258,No
+Dr. Iyer,KA,Orthopedics,307,145,258413.86,0.472312704,No
+Dr. Verma,WB,Emergency Care,753,232,254753.56,0.30810093,No
+Dr. Reddy,GJ,Emergency Care,846,667,595554.88,0.788416076,Yes
+Dr. Patel,RJ,Emergency Care,467,206,269973.27,0.44111349,No
+Dr. Singh,UP,Emergency Care,222,206,316228.34,0.927927928,Yes
+Dr. Joshi,AP,Orthopedics,682,553,1375158.11,0.81085044,Yes
+Dr. Das,PB,Pain Management,823,608,1295512.14,0.738760632,Yes
+Dr. Kumar,TN,Pain Management,279,223,346598.87,0.799283154,Yes
+Dr. Sharma,MH,Emergency Care,764,691,1282610.62,0.904450262,Yes
+Dr. Mehta,DL,Emergency Care,715,673,1668319.92,0.941258741,Yes
+Dr. Iyer,KA,Pain Management,964,757,1863589.04,0.78526971,Yes
+Dr. Verma,WB,General Medicine,849,485,1194343.44,0.571260306,No
+Dr. Reddy,GJ,Orthopedics,457,424,886708.09,0.927789934,Yes
+Dr. Patel,RJ,Emergency Care,851,401,839711.83,0.471210341,No
+Dr. Singh,UP,Pain Management,894,603,647844.88,0.674496644,Yes
+Dr. Joshi,AP,Internal Medicine,289,152,144187.6,0.525951557,No
+Dr. Das,PB,General Medicine,668,417,553225.71,0.624251497,Yes
+Dr. Kumar,TN,Internal Medicine,272,235,482306.36,0.863970588,Yes
+Dr. Sharma,MH,Orthopedics,486,383,445762.29,0.788065844,Yes
+Dr. Mehta,DL,Orthopedics,532,367,898679.18,0.689849624,Yes
+Dr. Iyer,KA,Internal Medicine,835,540,616647.67,0.646706587,Yes
+Dr. Verma,WB,Internal Medicine,510,464,824563.5,0.909803922,Yes
+Dr. Reddy,GJ,Emergency Care,198,101,223780.45,0.51010101,No
+Dr. Patel,RJ,General Medicine,478,251,451117.45,0.525104603,No
+Dr. Singh,UP,Emergency Care,683,465,1136294.07,0.680819912,Yes
+Dr. Joshi,AP,Emergency Care,504,371,845002.25,0.736111111,Yes
+Dr. Das,PB,Emergency Care,151,139,129665.09,0.920529801,Yes
+Dr. Kumar,TN,Internal Medicine,512,485,704518.94,0.947265625,Yes
+Dr. Sharma,MH,Emergency Care,236,214,454087.19,0.906779661,Yes
+Dr. Mehta,DL,Orthopedics,999,388,343087.14,0.388388388,No
+Dr. Iyer,KA,Emergency Care,960,722,829907.04,0.752083333,Yes
+Dr. Verma,WB,General Medicine,922,831,881030.06,0.901301518,Yes
+Dr. Reddy,GJ,Pain Management,470,294,702634.84,0.625531915,Yes
+Dr. Patel,RJ,Emergency Care,792,407,533875.92,0.513888889,No
+Dr. Singh,UP,Internal Medicine,211,189,162978.8,0.895734597,Yes
+Dr. Joshi,AP,Orthopedics,535,260,280476.09,0.485981308,No
+Dr. Das,PB,Pain Management,166,156,164815.59,0.939759036,Yes
+Dr. Kumar,TN,Emergency Care,747,573,1365410.59,0.767068273,Yes
+Dr. Sharma,MH,General Medicine,271,245,392886.31,0.904059041,Yes
+Dr. Mehta,DL,Pain Management,136,48,51162.03,0.352941176,No
+Dr. Iyer,KA,Internal Medicine,790,261,272285.65,0.330379747,No
+Dr. Verma,WB,Pain Management,949,601,948814.5,0.633298209,Yes
+Dr. Reddy,GJ,Pain Management,600,283,531038.15,0.471666667,No
+Dr. Patel,RJ,Internal Medicine,933,629,746071.23,0.674169346,Yes
+Dr. Singh,UP,Internal Medicine,486,166,289994.53,0.341563786,No
+Dr. Joshi,AP,Internal Medicine,560,249,409893.84,0.444642857,No
+Dr. Das,PB,Pain Management,990,491,989268.7,0.495959596,No
+Dr. Kumar,TN,Emergency Care,880,666,1253156.41,0.756818182,Yes
+Dr. Sharma,MH,Pain Management,727,683,989941,0.939477304,Yes
+Dr. Mehta,DL,General Medicine,288,272,631517.12,0.944444444,Yes
+Dr. Iyer,KA,Orthopedics,741,489,537638.31,0.659919028,Yes
+Dr. Verma,WB,Internal Medicine,839,542,709510.56,0.646007151,Yes
+Dr. Reddy,GJ,Emergency Care,113,61,80403.76,0.539823009,No
+Dr. Patel,RJ,Emergency Care,782,282,456519.92,0.360613811,No
+Dr. Singh,UP,Pain Management,961,560,898298.21,0.582726327,No
+Dr. Joshi,AP,Emergency Care,530,168,389912.42,0.316981132,No
+Dr. Das,PB,Internal Medicine,825,609,528115.72,0.738181818,Yes
+Dr. Kumar,TN,Pain Management,317,146,247022.11,0.460567823,No
+Dr. Sharma,MH,Pain Management,475,381,622029.39,0.802105263,Yes
+Dr. Mehta,DL,Internal Medicine,808,479,584408.81,0.592821782,No
+Dr. Iyer,KA,Orthopedics,385,262,382858.25,0.680519481,Yes
+Dr. Verma,WB,Orthopedics,196,118,171570.13,0.602040816,Yes
+Dr. Reddy,GJ,General Medicine,698,649,1135976.18,0.929799427,Yes
+Dr. Patel,RJ,Orthopedics,483,265,296790.57,0.548654244,No
+Dr. Singh,UP,Internal Medicine,356,276,474956.71,0.775280899,Yes
+Dr. Joshi,AP,General Medicine,181,163,306521.49,0.900552486,Yes
+Dr. Das,PB,Internal Medicine,616,560,1070680.91,0.909090909,Yes
+Dr. Kumar,TN,Internal Medicine,196,121,190793.76,0.617346939,Yes
+Dr. Sharma,MH,Pain Management,739,627,950696.11,0.848443843,Yes
+Dr. Mehta,DL,General Medicine,882,546,1216467.92,0.619047619,Yes
+Dr. Iyer,KA,General Medicine,552,261,637886.54,0.472826087,No
+Dr. Verma,WB,Internal Medicine,632,266,230803.08,0.420886076,No
+Dr. Reddy,GJ,Pain Management,414,376,422802.83,0.90821256,Yes
+Dr. Patel,RJ,General Medicine,868,518,1246049.12,0.596774194,No
+Dr. Singh,UP,Orthopedics,667,306,594411.97,0.458770615,No
+Dr. Joshi,AP,General Medicine,904,699,753316.3,0.773230088,Yes
+Dr. Das,PB,General Medicine,508,445,402549.17,0.875984252,Yes
+Dr. Kumar,TN,Orthopedics,567,328,798654.22,0.578483245,No
+Dr. Sharma,MH,General Medicine,321,114,218058.43,0.355140187,No
+Dr. Mehta,DL,Emergency Care,966,512,607662.09,0.530020704,No
+Dr. Iyer,KA,Internal Medicine,759,604,1447646.16,0.795783926,Yes
+Dr. Verma,WB,Emergency Care,675,232,333271.56,0.343703704,No
+Dr. Reddy,GJ,Internal Medicine,781,712,636062.2,0.911651729,Yes
+Dr. Patel,RJ,General Medicine,538,244,507735.9,0.453531599,No
+Dr. Singh,UP,Internal Medicine,173,113,157585.46,0.653179191,Yes
+Dr. Joshi,AP,General Medicine,336,284,565840.88,0.845238095,Yes
+Dr. Das,PB,Internal Medicine,587,355,366450.81,0.604770017,Yes
+Dr. Kumar,TN,Internal Medicine,164,125,267630.18,0.762195122,Yes
+Dr. Sharma,MH,General Medicine,209,107,211483.17,0.511961722,No
+Dr. Mehta,DL,Internal Medicine,635,236,248447.22,0.371653543,No
+Dr. Iyer,KA,Emergency Care,505,369,786449.9,0.730693069,Yes
+Dr. Verma,WB,Emergency Care,708,624,1425848.7,0.881355932,Yes
+Dr. Reddy,GJ,Emergency Care,806,298,610926.48,0.369727047,No
+Dr. Patel,RJ,Emergency Care,554,223,404205.85,0.402527076,No
+Dr. Singh,UP,Pain Management,698,458,843363,0.656160458,Yes
+Dr. Joshi,AP,Orthopedics,422,327,479549.1,0.774881517,Yes
+Dr. Das,PB,Pain Management,187,62,86544.1,0.331550802,No
+Dr. Kumar,TN,General Medicine,438,153,189469.91,0.349315068,No
+Dr. Sharma,MH,Emergency Care,291,223,443838.35,0.766323024,Yes
+Dr. Mehta,DL,Pain Management,349,303,486677.97,0.868194842,Yes
+Dr. Iyer,KA,General Medicine,374,327,749829.47,0.874331551,Yes
+Dr. Verma,WB,Internal Medicine,223,120,233093.05,0.538116592,No
+Dr. Reddy,GJ,Pain Management,547,303,306133.05,0.55393053,No
+Dr. Patel,RJ,Pain Management,960,382,407115,0.397916667,No
+Dr. Singh,UP,Pain Management,613,267,318461.87,0.435562806,No
+Dr. Joshi,AP,General Medicine,989,906,1538781.82,0.916076845,Yes
+Dr. Das,PB,Pain Management,765,573,1411487.21,0.749019608,Yes
+Dr. Kumar,TN,Internal Medicine,105,53,87374.93,0.504761905,No
+Dr. Sharma,MH,Pain Management,606,305,725548.65,0.50330033,No
+Dr. Mehta,DL,Pain Management,984,480,1124327.13,0.487804878,No
+Dr. Iyer,KA,Internal Medicine,658,521,1214696.7,0.791793313,Yes
+Dr. Verma,WB,Orthopedics,769,525,699436.85,0.682704811,Yes
+Dr. Reddy,GJ,Orthopedics,919,408,763187.49,0.443960827,No
+Dr. Patel,RJ,General Medicine,140,72,92325.88,0.514285714,No
+Dr. Singh,UP,Orthopedics,222,135,294211.76,0.608108108,Yes
+Dr. Joshi,AP,Pain Management,820,330,451335.74,0.402439024,No
+Dr. Das,PB,Emergency Care,145,123,276301.19,0.848275862,Yes
+Dr. Kumar,TN,Internal Medicine,379,158,170391.53,0.416886544,No
+Dr. Sharma,MH,Pain Management,374,230,476591.81,0.614973262,Yes
+Dr. Mehta,DL,Orthopedics,241,223,283117.15,0.925311203,Yes
+Dr. Iyer,KA,Emergency Care,635,484,843538.96,0.762204724,Yes
+Dr. Verma,WB,Pain Management,371,180,348478.82,0.485175202,No
+Dr. Reddy,GJ,Orthopedics,760,421,834226.36,0.553947368,No
+Dr. Patel,RJ,General Medicine,132,67,108744.11,0.507575758,No
+Dr. Singh,UP,Internal Medicine,532,384,365361.02,0.721804511,Yes
+Dr. Joshi,AP,Internal Medicine,182,77,136927.59,0.423076923,No
+Dr. Das,PB,Orthopedics,542,360,543402.66,0.664206642,Yes
+Dr. Kumar,TN,Orthopedics,215,89,210111.18,0.413953488,No
+Dr. Sharma,MH,Orthopedics,241,226,471486.48,0.937759336,Yes
+Dr. Mehta,DL,Pain Management,590,481,652902.07,0.815254237,Yes
+Dr. Iyer,KA,Orthopedics,770,512,640832.21,0.664935065,Yes
+Dr. Verma,WB,Pain Management,471,433,773906.11,0.919320594,Yes
+Dr. Reddy,GJ,Internal Medicine,140,47,90217.68,0.335714286,No
+Dr. Patel,RJ,Internal Medicine,952,611,1148519.97,0.641806723,Yes
+Dr. Singh,UP,General Medicine,814,592,1123160.15,0.727272727,Yes
+Dr. Joshi,AP,Orthopedics,194,154,136685.23,0.793814433,Yes
+Dr. Das,PB,Pain Management,579,494,1184465.61,0.853195164,Yes
+Dr. Kumar,TN,Internal Medicine,352,270,489030.19,0.767045455,Yes
+Dr. Sharma,MH,Orthopedics,676,622,1447879.39,0.920118343,Yes
+Dr. Mehta,DL,Orthopedics,851,640,1105314.32,0.752056404,Yes
+Dr. Iyer,KA,Emergency Care,990,343,381419.86,0.346464646,No
+Dr. Verma,WB,Orthopedics,451,328,785575.08,0.727272727,Yes
+Dr. Reddy,GJ,Emergency Care,245,184,242468.73,0.751020408,Yes
+Dr. Patel,RJ,General Medicine,904,578,1272389.17,0.639380531,Yes
+Dr. Singh,UP,Orthopedics,554,229,356135.57,0.413357401,No
+Dr. Joshi,AP,Pain Management,569,180,409634.05,0.316344464,No
+Dr. Das,PB,Internal Medicine,868,586,1208395.34,0.675115207,Yes
+Dr. Kumar,TN,General Medicine,621,290,614196.68,0.466988728,No
+Dr. Sharma,MH,Pain Management,363,116,251147.21,0.319559229,No
+Dr. Mehta,DL,Orthopedics,157,132,215599.14,0.840764331,Yes
+Dr. Iyer,KA,General Medicine,679,635,529263.61,0.935198822,Yes
+Dr. Verma,WB,Pain Management,694,615,1236036.83,0.886167147,Yes
+Dr. Reddy,GJ,Orthopedics,677,555,603551.1,0.819793205,Yes
+Dr. Patel,RJ,Emergency Care,490,187,228802.78,0.381632653,No
+Dr. Singh,UP,Pain Management,283,85,183906.42,0.300353357,No
+Dr. Joshi,AP,Internal Medicine,749,409,982861.93,0.546061415,No
+Dr. Das,PB,Orthopedics,835,573,1286237.72,0.686227545,Yes
+Dr. Kumar,TN,Emergency Care,141,55,75848.72,0.390070922,No
+Dr. Sharma,MH,Emergency Care,671,361,551329.16,0.538002981,No
+Dr. Mehta,DL,Pain Management,412,206,412937.45,0.5,No
+Dr. Iyer,KA,Internal Medicine,121,57,121255.53,0.47107438,No
+Dr. Verma,WB,General Medicine,927,461,479818.85,0.497303128,No
+Dr. Reddy,GJ,Pain Management,409,128,187218.95,0.312958435,No
+Dr. Patel,RJ,General Medicine,951,797,1781818.27,0.838065195,Yes
+Dr. Singh,UP,Emergency Care,202,158,308081.89,0.782178218,Yes
+Dr. Joshi,AP,Pain Management,691,542,476966.97,0.784370478,Yes
+Dr. Das,PB,Pain Management,258,95,211437.52,0.368217054,No
+Dr. Kumar,TN,Emergency Care,954,595,1396769.65,0.623689727,Yes
+Dr. Sharma,MH,Internal Medicine,492,418,1007173.46,0.849593496,Yes
+Dr. Mehta,DL,Internal Medicine,721,315,689149,0.436893204,No
+Dr. Iyer,KA,Internal Medicine,207,99,183748.72,0.47826087,No
+Dr. Verma,WB,Emergency Care,872,318,391735.93,0.364678899,No
+Dr. Reddy,GJ,Internal Medicine,801,510,945398.22,0.63670412,Yes
+Dr. Patel,RJ,Orthopedics,670,416,783111.64,0.620895522,Yes
+Dr. Singh,UP,General Medicine,763,305,527127.19,0.399737877,No
+Dr. Joshi,AP,Internal Medicine,222,165,365100.4,0.743243243,Yes
+Dr. Das,PB,Pain Management,418,364,661052.67,0.870813397,Yes
+Dr. Kumar,TN,Internal Medicine,353,267,355940.52,0.756373938,Yes
+Dr. Sharma,MH,Emergency Care,149,68,82480.42,0.456375839,No
+Dr. Mehta,DL,Orthopedics,610,366,628315.81,0.6,No
+Dr. Iyer,KA,Internal Medicine,808,647,1490670.87,0.800742574,Yes
+Dr. Verma,WB,General Medicine,375,185,366520.53,0.493333333,No
+Dr. Reddy,GJ,Emergency Care,458,174,218246.84,0.379912664,No
+Dr. Patel,RJ,Emergency Care,227,125,105932.9,0.550660793,No
+Dr. Singh,UP,Internal Medicine,846,748,1495240.85,0.884160757,Yes
+Dr. Joshi,AP,General Medicine,563,182,381160.07,0.323268206,No
+Dr. Das,PB,Pain Management,245,200,305871.6,0.816326531,Yes
+Dr. Kumar,TN,Emergency Care,723,442,748503.13,0.611341632,Yes
+Dr. Sharma,MH,Internal Medicine,344,204,227897.25,0.593023256,No
+Dr. Mehta,DL,General Medicine,862,477,444818.58,0.553364269,No
+Dr. Iyer,KA,Orthopedics,949,607,758961.96,0.639620653,Yes
+Dr. Verma,WB,Emergency Care,905,685,741032.3,0.756906077,Yes
+Dr. Reddy,GJ,Pain Management,144,83,196846.95,0.576388889,No
+Dr. Patel,RJ,Emergency Care,638,431,1004417.03,0.675548589,Yes
+Dr. Singh,UP,Orthopedics,777,686,573642.05,0.882882883,Yes
+Dr. Joshi,AP,Orthopedics,865,644,1493513.62,0.744508671,Yes
+Dr. Das,PB,Orthopedics,210,129,226522.77,0.614285714,Yes
+Dr. Kumar,TN,Orthopedics,366,188,435200.54,0.513661202,No
+Dr. Sharma,MH,Orthopedics,397,372,321341.14,0.937027708,Yes
+Dr. Mehta,DL,Internal Medicine,764,267,339140.49,0.34947644,No
+Dr. Iyer,KA,Emergency Care,708,512,1061054.57,0.723163842,Yes
+Dr. Verma,WB,Emergency Care,354,233,558601.62,0.65819209,Yes
+Dr. Reddy,GJ,Emergency Care,280,138,268782.22,0.492857143,No
+Dr. Patel,RJ,Orthopedics,413,368,556133.2,0.891041162,Yes
+Dr. Singh,UP,Internal Medicine,422,168,211264.05,0.398104265,No
+Dr. Joshi,AP,General Medicine,509,234,367010.23,0.459724951,No
+Dr. Das,PB,Orthopedics,675,457,866452.77,0.677037037,Yes
+Dr. Kumar,TN,Emergency Care,688,241,520391.74,0.350290698,No
+Dr. Sharma,MH,Orthopedics,932,637,918505.39,0.683476395,Yes
+Dr. Mehta,DL,Orthopedics,578,441,1054583.06,0.762975779,Yes
+Dr. Iyer,KA,General Medicine,849,499,1039655.51,0.587750294,No
+Dr. Verma,WB,Orthopedics,216,158,141616.26,0.731481481,Yes
+Dr. Reddy,GJ,Pain Management,279,189,198446.36,0.677419355,Yes
+Dr. Patel,RJ,Orthopedics,481,375,659271.49,0.77962578,Yes
+Dr. Singh,UP,Internal Medicine,271,188,452292.73,0.693726937,Yes
+Dr. Joshi,AP,Internal Medicine,875,593,789316.72,0.677714286,Yes
+Dr. Das,PB,Internal Medicine,386,118,244694.79,0.305699482,No
+Dr. Kumar,TN,Orthopedics,174,92,113056.79,0.528735632,No
+Dr. Sharma,MH,Orthopedics,937,436,959339.73,0.465314835,No
+Dr. Mehta,DL,Emergency Care,619,479,445988.88,0.773828756,Yes
+Dr. Iyer,KA,General Medicine,181,165,185158.06,0.91160221,Yes
+Dr. Verma,WB,Emergency Care,741,361,743064.14,0.487179487,No
+Dr. Reddy,GJ,General Medicine,675,336,370515.32,0.497777778,No
+Dr. Patel,RJ,Orthopedics,170,142,147607.2,0.835294118,Yes
+Dr. Singh,UP,Internal Medicine,341,145,290802.12,0.425219941,No
+Dr. Joshi,AP,Emergency Care,881,719,1440324.73,0.816118048,Yes
+Dr. Das,PB,Emergency Care,296,192,217649.24,0.648648649,Yes
+Dr. Kumar,TN,Orthopedics,411,357,348424.04,0.868613139,Yes
+Dr. Sharma,MH,Orthopedics,104,53,92321.73,0.509615385,No
+Dr. Mehta,DL,Orthopedics,430,394,581754.47,0.91627907,Yes
+Dr. Iyer,KA,Internal Medicine,846,636,1479509.03,0.75177305,Yes
+Dr. Verma,WB,Orthopedics,626,407,434580.53,0.650159744,Yes
+Dr. Reddy,GJ,Orthopedics,793,556,1049806.41,0.701134931,Yes
+Dr. Patel,RJ,Orthopedics,701,271,483746.41,0.386590585,No
+Dr. Singh,UP,Emergency Care,577,326,333165.32,0.564991334,No
+Dr. Joshi,AP,Pain Management,743,355,716321.54,0.477792732,No
+Dr. Das,PB,Internal Medicine,834,250,461210.25,0.299760192,No
+Dr. Kumar,TN,Pain Management,222,207,419920.24,0.932432432,Yes
+Dr. Sharma,MH,Pain Management,955,695,755002.03,0.727748691,Yes
+Dr. Mehta,DL,Emergency Care,897,648,1239730.33,0.722408027,Yes
+Dr. Iyer,KA,General Medicine,632,360,838891.79,0.569620253,No
+Dr. Verma,WB,Pain Management,491,341,804162.93,0.694501018,Yes
+Dr. Reddy,GJ,Internal Medicine,992,382,662116.73,0.385080645,No
+Dr. Patel,RJ,Orthopedics,767,664,683129.84,0.865710561,Yes
+Dr. Singh,UP,Orthopedics,275,163,156425.12,0.592727273,No
+Dr. Joshi,AP,Emergency Care,589,306,615919.76,0.519524618,No
+Dr. Das,PB,Internal Medicine,847,471,558878.84,0.556080283,No
+Dr. Kumar,TN,Pain Management,773,648,1334917.22,0.838292367,Yes
+Dr. Sharma,MH,General Medicine,726,540,492500.42,0.743801653,Yes
+Dr. Mehta,DL,Pain Management,452,212,303811.54,0.469026549,No
+Dr. Iyer,KA,Orthopedics,764,653,1042595.37,0.854712042,Yes
+Dr. Verma,WB,Orthopedics,380,124,247948.39,0.326315789,No
+Dr. Reddy,GJ,Orthopedics,403,267,315838.24,0.662531017,Yes
+Dr. Patel,RJ,Internal Medicine,662,261,372694.07,0.394259819,No
+Dr. Singh,UP,Orthopedics,431,346,452744.25,0.802784223,Yes
+Dr. Joshi,AP,Orthopedics,109,95,168149.7,0.871559633,Yes
+Dr. Das,PB,Pain Management,240,187,383736.39,0.779166667,Yes
+Dr. Kumar,TN,Internal Medicine,792,740,1164050.1,0.934343434,Yes
+Dr. Sharma,MH,Emergency Care,483,440,806617.24,0.910973085,Yes
+Dr. Mehta,DL,General Medicine,293,258,598452.41,0.880546075,Yes
+Dr. Iyer,KA,Internal Medicine,792,668,953298.99,0.843434343,Yes
+Dr. Verma,WB,Internal Medicine,624,576,1196196.83,0.923076923,Yes
+Dr. Reddy,GJ,Pain Management,965,871,1988340.53,0.902590674,Yes
+Dr. Patel,RJ,Pain Management,991,551,559009.98,0.556004036,No
+Dr. Singh,UP,Internal Medicine,949,550,1349448.86,0.579557429,No
+Dr. Joshi,AP,Pain Management,454,237,224544.88,0.522026432,No
+Dr. Das,PB,Pain Management,588,495,681415.89,0.841836735,Yes
+Dr. Kumar,TN,Internal Medicine,583,300,323577.16,0.51457976,No
+Dr. Sharma,MH,Orthopedics,659,467,963136.98,0.708649469,Yes
+Dr. Mehta,DL,Emergency Care,133,109,182621.58,0.819548872,Yes
+Dr. Iyer,KA,Pain Management,787,472,416012.6,0.59974587,No
+Dr. Verma,WB,Emergency Care,591,552,963011.65,0.934010152,Yes
+Dr. Reddy,GJ,General Medicine,383,180,441921.88,0.46997389,No
+Dr. Patel,RJ,General Medicine,474,260,394465.8,0.548523207,No
+Dr. Singh,UP,Internal Medicine,357,308,455828.53,0.862745098,Yes
+Dr. Joshi,AP,Internal Medicine,974,575,579067.76,0.590349076,No
+Dr. Das,PB,Internal Medicine,692,461,894309.23,0.666184971,Yes
+Dr. Kumar,TN,Pain Management,871,355,740360.83,0.407577497,No
+Dr. Sharma,MH,Pain Management,885,791,1799566.16,0.893785311,Yes
+Dr. Mehta,DL,Orthopedics,662,531,1078635.63,0.802114804,Yes
+Dr. Iyer,KA,Orthopedics,568,236,346847.04,0.415492958,No
+Dr. Verma,WB,Orthopedics,735,691,1708225.49,0.940136054,Yes
+Dr. Reddy,GJ,Pain Management,998,571,834677.88,0.572144289,No
+Dr. Patel,RJ,Internal Medicine,967,866,2131105.51,0.895553257,Yes
+Dr. Singh,UP,General Medicine,527,408,840867.19,0.774193548,Yes
+Dr. Joshi,AP,General Medicine,763,632,976973.08,0.828309305,Yes
+Dr. Das,PB,Internal Medicine,303,120,205101.3,0.396039604,No
+Dr. Kumar,TN,Internal Medicine,865,443,558760.15,0.512138728,No
+Dr. Sharma,MH,General Medicine,980,541,888820.44,0.552040816,No
+Dr. Mehta,DL,Internal Medicine,630,584,692848.31,0.926984127,Yes
+Dr. Iyer,KA,Internal Medicine,531,212,181591.55,0.399246704,No
+Dr. Verma,WB,Orthopedics,158,116,283049.92,0.734177215,Yes
+Dr. Reddy,GJ,Emergency Care,220,137,134347.95,0.622727273,Yes
+Dr. Patel,RJ,Emergency Care,679,569,1397930.82,0.837997054,Yes
+Dr. Singh,UP,General Medicine,729,502,494041.73,0.68861454,Yes
+Dr. Joshi,AP,Orthopedics,741,317,449822.65,0.42780027,No
+Dr. Das,PB,Internal Medicine,763,408,970827.76,0.534731324,No
+Dr. Kumar,TN,Pain Management,105,44,64840.43,0.419047619,No
+Dr. Sharma,MH,Orthopedics,236,183,281992.5,0.775423729,Yes
+Dr. Mehta,DL,Orthopedics,323,233,412549.84,0.721362229,Yes
+Dr. Iyer,KA,Internal Medicine,721,393,482200.95,0.545076283,No
+Dr. Verma,WB,Emergency Care,762,540,668036.29,0.708661417,Yes
+Dr. Reddy,GJ,General Medicine,417,293,685302.78,0.70263789,Yes
+Dr. Patel,RJ,Orthopedics,943,460,895688.69,0.487804878,No
+Dr. Singh,UP,General Medicine,799,538,942628.51,0.673341677,Yes
+Dr. Joshi,AP,General Medicine,573,434,1058155.38,0.757417103,Yes
+Dr. Das,PB,Internal Medicine,967,310,768461.31,0.320579111,No
+Dr. Kumar,TN,General Medicine,412,239,223649.31,0.580097087,No
+Dr. Sharma,MH,Pain Management,527,313,515371.07,0.593927894,No
+Dr. Mehta,DL,Pain Management,187,167,295194.48,0.893048128,Yes
+Dr. Iyer,KA,Orthopedics,899,289,258652.07,0.321468298,No
+Dr. Verma,WB,Internal Medicine,818,424,677788.79,0.518337408,No
+Dr. Reddy,GJ,Pain Management,999,905,1096255.7,0.905905906,Yes
+Dr. Patel,RJ,Emergency Care,483,173,241896.03,0.358178054,No
+Dr. Singh,UP,Orthopedics,743,478,735738.56,0.64333782,Yes
+Dr. Joshi,AP,Emergency Care,822,660,1149673.67,0.802919708,Yes
+Dr. Das,PB,General Medicine,842,495,599848.47,0.587885986,No
+Dr. Kumar,TN,Pain Management,443,273,477742.19,0.616252822,Yes
+Dr. Sharma,MH,General Medicine,452,367,712180.67,0.811946903,Yes
+Dr. Mehta,DL,Internal Medicine,974,441,745002.19,0.452772074,No
+Dr. Iyer,KA,General Medicine,918,783,1727635.04,0.852941176,Yes
+Dr. Verma,WB,Internal Medicine,568,188,203054.52,0.330985915,No
+Dr. Reddy,GJ,Orthopedics,322,130,120510.19,0.403726708,No
+Dr. Patel,RJ,General Medicine,654,410,609449.91,0.626911315,Yes
+Dr. Singh,UP,Internal Medicine,632,599,1379552.96,0.94778481,Yes
+Dr. Joshi,AP,Pain Management,151,116,167926.43,0.768211921,Yes
+Dr. Das,PB,Pain Management,627,271,647131.91,0.432216906,No
+Dr. Kumar,TN,General Medicine,745,276,244404.29,0.370469799,No
+Dr. Sharma,MH,General Medicine,644,595,1044051.19,0.923913043,Yes
+Dr. Mehta,DL,Internal Medicine,955,758,1833699.08,0.793717277,Yes
+Dr. Iyer,KA,Pain Management,204,153,275902.79,0.75,Yes
+Dr. Verma,WB,Internal Medicine,917,518,1200225.65,0.564885496,No
+Dr. Reddy,GJ,Pain Management,123,112,125929.26,0.910569106,Yes
+Dr. Patel,RJ,Pain Management,149,53,126416.47,0.355704698,No
+Dr. Singh,UP,Pain Management,517,181,394469.95,0.350096712,No
+Dr. Joshi,AP,General Medicine,686,638,721145.5,0.930029155,Yes
+Dr. Das,PB,General Medicine,510,213,466929.78,0.417647059,No
+Dr. Kumar,TN,General Medicine,623,269,392522.77,0.431781701,No
+Dr. Sharma,MH,Emergency Care,740,650,1412360.37,0.878378378,Yes
+Dr. Mehta,DL,Pain Management,370,117,191378.91,0.316216216,No
+Dr. Iyer,KA,General Medicine,497,258,525297.87,0.519114688,No
+Dr. Verma,WB,Orthopedics,525,198,288047.35,0.377142857,No
+Dr. Reddy,GJ,Pain Management,420,350,440280.14,0.833333333,Yes
+Dr. Patel,RJ,Internal Medicine,507,198,314442.18,0.390532544,No
+Dr. Singh,UP,Emergency Care,321,242,518603.09,0.753894081,Yes
+Dr. Joshi,AP,General Medicine,429,245,495889.31,0.571095571,No
+Dr. Das,PB,Orthopedics,716,542,504182.67,0.75698324,Yes
+Dr. Kumar,TN,Internal Medicine,379,338,386850.55,0.89182058,Yes
+Dr. Sharma,MH,Pain Management,818,476,414774.24,0.58190709,No
+Dr. Mehta,DL,Orthopedics,187,147,147538.31,0.786096257,Yes
+Dr. Iyer,KA,Orthopedics,918,723,1692854.72,0.787581699,Yes
+Dr. Verma,WB,Emergency Care,493,199,291079.34,0.403651116,No
+Dr. Reddy,GJ,Pain Management,889,426,610059.13,0.479190101,No
+Dr. Patel,RJ,Emergency Care,176,137,261769.55,0.778409091,Yes
+Dr. Singh,UP,Pain Management,181,170,357578.94,0.939226519,Yes
+Dr. Joshi,AP,Pain Management,679,464,409223.2,0.683357879,Yes
+Dr. Das,PB,General Medicine,559,309,260803.43,0.552772809,No
+Dr. Kumar,TN,Orthopedics,222,117,182318.63,0.527027027,No
+Dr. Sharma,MH,Orthopedics,943,787,938560.68,0.83457052,Yes
+Dr. Mehta,DL,Internal Medicine,783,576,1170979.77,0.735632184,Yes
+Dr. Iyer,KA,Internal Medicine,607,237,464347.65,0.390444811,No
+Dr. Verma,WB,Emergency Care,821,396,381978.45,0.482338611,No
+Dr. Reddy,GJ,Internal Medicine,673,467,807382.5,0.693907875,Yes
+Dr. Patel,RJ,General Medicine,242,116,189020.05,0.479338843,No
+Dr. Singh,UP,General Medicine,874,644,1182343.3,0.736842105,Yes
+Dr. Joshi,AP,Emergency Care,177,100,149089.58,0.564971751,No
+Dr. Das,PB,Emergency Care,844,765,1036996.19,0.906398104,Yes
+Dr. Kumar,TN,Pain Management,826,250,485157.41,0.302663438,No
+Dr. Sharma,MH,Orthopedics,109,50,85846.07,0.458715596,No
+Dr. Mehta,DL,Emergency Care,475,275,460415.94,0.578947368,No
+Dr. Iyer,KA,Orthopedics,773,404,581283.86,0.522639069,No
+Dr. Verma,WB,Emergency Care,305,254,521129.61,0.832786885,Yes
+Dr. Reddy,GJ,General Medicine,521,331,413259.49,0.635316699,Yes
+Dr. Patel,RJ,Internal Medicine,545,442,1062081.28,0.811009174,Yes
+Dr. Singh,UP,Emergency Care,239,139,264979.16,0.581589958,No
+Dr. Joshi,AP,Orthopedics,919,314,366458.28,0.341675734,No
+Dr. Das,PB,Pain Management,1000,800,1033653.78,0.8,Yes
